@@ -1,0 +1,15 @@
+apiVersion: v1
+entries:
+  ascend-device-plugin:
+  - apiVersion: v2
+    appVersion: v1.5.0
+    created: "2026-12-11T02:38:57.439609627Z"
+    description: HAMi Ascend device plugin
+    digest: 10c6e2af76906653f0d3a8d7356a66921fe8bffcbd4db1ab80f9d488d6c0d0a7
+    kubeVersion: '>=1.20.0-0'
+    name: ascend-device-plugin
+    type: application
+    urls:
+    - https://github.com/band-p/ascend-device-plugin/releases/download/ascend-device-plugin-0.2.2/ascend-device-plugin-0.2.2.tgz
+    version: 0.2.2
+generated: "2026-12-11T02:38:57.439613292Z"
